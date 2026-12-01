@@ -200,6 +200,8 @@ export function CheckoutForm({ plan }: { plan: Plan }) {
             type="text"
             required
             list="niche-options"
+            // Dealer Growth is only sold to dealerships, so the niche is filled in.
+            defaultValue={plan.id === "dealer-growth" ? "Motor and automotive" : undefined}
             placeholder="Plumbing, dentistry, gym…"
             className={field}
           />

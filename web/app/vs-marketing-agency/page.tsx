@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { ButtonLink, Check, Container, Section } from "@/components/ui";
 import { JsonLd } from "@/components/json-ld";
 import { CHANNELS } from "@/lib/channels";
-import { PLAN_LIST, RESULTS_DISCLAIMER, SPEND_DISCLOSURE } from "@/lib/plans";
+import { CORE_PLANS, PLANS, RESULTS_DISCLAIMER, SPEND_DISCLOSURE } from "@/lib/plans";
 import { breadcrumbSchema, faqSchema, graph, webPageSchema } from "@/lib/schema";
 import { absoluteUrl } from "@/lib/site";
 
@@ -57,7 +57,7 @@ const HONEST = [
 const COSTS = [
   {
     title: "Scope: what work is included?",
-    body: "Scale gives you the platform to manage your own advertising. Dominate adds help to plan, build and launch campaigns. For broader brand strategy, creative production or ongoing management, compare the services in an agency proposal.",
+    body: "Scale gives you the platform to manage your own advertising. Dominate adds help to plan, build and launch campaigns. Dealer Growth is fully managed Facebook and Instagram advertising for car dealerships. For broader brand strategy, creative production or ongoing management, compare the services in an agency proposal.",
   },
   {
     title: "Control: who makes campaign decisions?",
@@ -81,7 +81,7 @@ const FAQS = [
   {
     question: "Is AI Ad Engine a marketing agency?",
     answer:
-      "AI Ad Engine is an advertising and lead-management platform. Scale is self-service. Dominate adds done-with-you campaign setup, help building and launching campaigns, priority onboarding and priority support. You stay involved in campaign decisions; it is not a full agency retainer.",
+      "AI Ad Engine is an advertising and lead-management platform. Scale is self-service. Dominate adds done-with-you campaign setup, help building and launching campaigns, priority onboarding and priority support; you stay involved in campaign decisions. Dealer Growth, for car dealerships only, is fully managed: our team runs your Facebook and Instagram campaigns and produces monthly vehicle commercials.",
   },
   {
     question: "How much does a marketing agency cost in South Africa?",
@@ -231,13 +231,13 @@ export default function VsMarketingAgencyPage() {
                 Choose self-service or guided support.
               </h2>
               <p className="mt-4 text-[15px] text-muted">
-                Both plans include the platform on a month-to-month subscription. Choose Scale
+                Every plan includes the platform on a month-to-month subscription. Choose Scale
                 to run campaigns yourself or Dominate for hands-on help to plan, build and launch.
               </p>
             </div>
 
             <div className="mx-auto mt-10 grid max-w-3xl gap-4 sm:grid-cols-2">
-              {PLAN_LIST.map((plan) => (
+              {CORE_PLANS.map((plan) => (
                 <div
                   key={plan.id}
                   className={`rounded-card border p-6 ${
@@ -265,6 +265,15 @@ export default function VsMarketingAgencyPage() {
 
             <p className="mx-auto mt-6 max-w-2xl text-center text-xs text-muted-2">
               {SPEND_DISCLOSURE}
+            </p>
+
+            <p className="mx-auto mt-3 max-w-2xl text-center text-[14px] leading-relaxed text-muted">
+              Running a car dealership?{" "}
+              <Link href="/#pricing" className="text-brand-2 underline underline-offset-4">
+                {PLANS["dealer-growth"].name}
+              </Link>{" "}
+              is our fully managed Facebook and Instagram advertising plan for dealerships, at{" "}
+              {PLANS["dealer-growth"].priceLabel} {PLANS["dealer-growth"].priceUnit}.
             </p>
           </Container>
         </Section>

@@ -23,7 +23,10 @@ function siteUrl(request: Request): string {
 function reference(planId: string): string {
   const stamp = Date.now().toString(36).toUpperCase();
   const salt = Math.random().toString(36).slice(2, 6).toUpperCase();
-  return `AAE-${planId.toUpperCase()}-${stamp}${salt}`;
+  // Letters only in the plan part: "dealer-growth" becomes DEALERGROWTH, so the
+  // reference keeps the AAE-PLAN-CODE shape that /api/payfast/confirmed checks.
+  const plan = planId.replace(/[^a-z]/gi, "").toUpperCase();
+  return `AAE-${plan}-${stamp}${salt}`;
 }
 
 export async function POST(request: Request) {

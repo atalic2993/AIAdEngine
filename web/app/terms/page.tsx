@@ -25,7 +25,11 @@ const BLOCKS: LegalBlock[] = [
   {
     heading: "2. Subscription plans",
     paragraphs: ["AI Ad Engine currently offers:"],
-    bullets: ["Scale — R599 per month", "Dominate — R1,599 per month"],
+    bullets: [
+      "Scale: R599 per month",
+      "Dominate: R1,599 per month",
+      "Dealer Growth: R3,999 per month, per dealership",
+    ],
   },
   {
     paragraphs: [
@@ -144,14 +148,23 @@ const BLOCKS: LegalBlock[] = [
     ],
   },
   {
-    heading: "10. Payments",
+    heading: "10. Dealer Growth plan",
+    paragraphs: [
+      "Dealer Growth is a done-for-you advertising service for motor vehicle dealerships. Each subscription covers one dealership.",
+      "Dealer Growth includes everything in the Dominate plan, together with the additional services listed for Dealer Growth on the AI Ad Engine pricing page, including four 30-second vehicle commercials per month and fully managed Facebook and Instagram advertising campaigns.",
+      "Customers remain responsible for supplying vehicle stock details, images, information, account access and approvals reasonably requested, and for their advertising budgets.",
+      "Dealer Growth includes a 30-day subscription money-back guarantee on the first Dealer Growth payment, as set out in the AI Ad Engine Refund & Cancellation Policy.",
+    ],
+  },
+  {
+    heading: "11. Payments",
     paragraphs: [
       "Payments are processed using PayFast or another payment provider selected by AI Ad Engine.",
       "By subscribing, the customer authorises recurring monthly subscription payments until the subscription is cancelled.",
     ],
   },
   {
-    heading: "11. Cancellation",
+    heading: "12. Cancellation",
     paragraphs: [
       "Customers may cancel their subscription at any time.",
       "Cancellation prevents future renewal charges.",
@@ -160,14 +173,14 @@ const BLOCKS: LegalBlock[] = [
     ],
   },
   {
-    heading: "12. Refunds",
+    heading: "13. Refunds",
     paragraphs: [
       "Refunds are governed by the AI Ad Engine Refund & Cancellation Policy.",
-      "Except where applicable law requires otherwise, subscription fees for a billing period that has already commenced and for which Services have been activated or made available are non-refundable.",
+      "Except under the Dealer Growth 30-day subscription money-back guarantee, or where applicable law requires otherwise, subscription fees for a billing period that has already commenced and for which Services have been activated or made available are non-refundable.",
     ],
   },
   {
-    heading: "13. Account suspension or termination",
+    heading: "14. Account suspension or termination",
     paragraphs: ["AI Ad Engine may suspend or terminate access where a customer:"],
     bullets: [
       "Fails to pay subscription fees",
@@ -179,40 +192,40 @@ const BLOCKS: LegalBlock[] = [
     ],
   },
   {
-    heading: "14. Intellectual property",
+    heading: "15. Intellectual property",
     paragraphs: [
       "AI Ad Engine branding, website content, documentation, graphics, processes and proprietary materials may not be copied, reproduced, resold or distributed without permission.",
       "Third-party software, trademarks and platforms remain the property of their respective owners.",
     ],
   },
   {
-    heading: "15. Limitation of liability",
+    heading: "16. Limitation of liability",
     paragraphs: [
       "To the maximum extent permitted under applicable law, AI Ad Engine shall not be liable for indirect, consequential or special losses arising from the use of the Services, including lost profits, missed opportunities or losses resulting from decisions made by third-party advertising platforms.",
       "Nothing in these Terms excludes any liability or statutory consumer right that may not lawfully be excluded.",
     ],
   },
   {
-    heading: "16. Changes to the service",
+    heading: "17. Changes to the service",
     paragraphs: [
       "AI Ad Engine may modify, improve, replace or discontinue platform features where reasonably necessary.",
     ],
   },
   {
-    heading: "17. Privacy",
+    heading: "18. Privacy",
     paragraphs: [
       "Personal information is processed in accordance with the AI Ad Engine Privacy Policy and applicable South African data protection legislation, including POPIA.",
     ],
   },
   {
-    heading: "18. South African law",
+    heading: "19. South African law",
     paragraphs: [
       "These Terms are governed by the laws of the Republic of South Africa.",
       "Nothing contained in these Terms is intended to exclude, restrict or override any statutory consumer right that cannot lawfully be excluded under applicable South African law.",
     ],
   },
   {
-    heading: "19. Contact",
+    heading: "20. Contact",
     paragraphs: [
       "Questions relating to these Terms may be submitted through the contact information displayed on aiadengine.co.za.",
     ],
@@ -225,7 +238,7 @@ export default function TermsPage() {
       title="Terms & Conditions"
       path="/terms"
       description="The terms that govern use of the AI Ad Engine website, platform, advertising tools and related services."
-      updated="August 2026"
+      updated="December 2026"
       blocks={BLOCKS}
     />
   );

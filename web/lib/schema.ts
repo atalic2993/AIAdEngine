@@ -68,7 +68,7 @@ export function websiteSchema() {
 }
 
 /**
- * The product itself, with both plans as offers. This is what lets a price in
+ * The product itself, with every plan as an offer. This is what lets a price in
  * Rands appear next to the listing instead of just a page title.
  */
 export function softwareSchema() {
@@ -107,6 +107,8 @@ export function softwareSchema() {
         priceCurrency: "ZAR",
         billingIncrement: 1,
         unitCode: "MON",
+        // "per month, per dealership" on Dealer Growth, so the basis travels with the price.
+        unitText: plan.priceUnit,
         billingDuration: 1,
       },
       // Stated plainly so the offer can never read as though ad spend is included.

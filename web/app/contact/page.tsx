@@ -121,7 +121,7 @@ export default function ContactPage() {
             <div className="mt-10 rounded-card border border-line bg-navy-2/70 p-6">
               <h2 className="text-[16px] font-semibold">Already know what you want?</h2>
               <p className="mt-2 text-[15px] leading-relaxed text-muted">
-                Both plans are month-to-month and you can cancel any time under our{" "}
+                All plans are month-to-month and you can cancel any time under our{" "}
                 <Link
                   href="/refund-cancellation-policy"
                   className="text-brand-2 underline underline-offset-4"
@@ -135,6 +135,9 @@ export default function ContactPage() {
                   Start Scale — R599/mo
                 </ButtonLink>
                 <ButtonLink href="/checkout/dominate">Start Dominate — R1,599/mo</ButtonLink>
+                <ButtonLink href="/checkout/dealer-growth" variant="chrome">
+                  Start Dealer Growth — R3,999/mo
+                </ButtonLink>
               </div>
             </div>
           </div>

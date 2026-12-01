@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <>
-      {/* The product and its two prices in Rands, plus the questions already
+      {/* The product and its prices in Rands, plus the questions already
           answered further down the page, in the form search engines read. */}
       <JsonLd
         data={graph(

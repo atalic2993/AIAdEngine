@@ -33,7 +33,7 @@ const STEPS = [
   },
   {
     title: "Build and launch your first campaign",
-    body: "Use the support included in your selected plan: Scale is self-service; Dominate adds hands-on help to plan, build and launch. Choose your budget, review the ads and submit your campaign for the advertising platform’s review.",
+    body: "Use the support included in your selected plan: Scale is self-service; Dominate adds hands-on help to plan, build and launch; on Dealer Growth our team builds and manages your Facebook and Instagram campaigns for you. Choose your budget, review the ads and submit your campaign for the advertising platform’s review.",
   },
 ];
 
@@ -88,7 +88,7 @@ export default async function WelcomePage({ searchParams }: PageProps<"/welcome"
                 </div>
                 <div>
                   <dt className="eyebrow">Subscription</dt>
-                  <dd className="tnum mt-0.5 text-[15px]">{plan.priceLabel} per month</dd>
+                  <dd className="tnum mt-0.5 text-[15px]">{plan.priceLabel} {plan.priceUnit}</dd>
                 </div>
                 {reference ? (
                   <div>

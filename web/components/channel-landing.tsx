@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { ButtonLink, Check, Container, Section } from "@/components/ui";
 import { JsonLd } from "@/components/json-ld";
 import { CHANNELS, type Channel } from "@/lib/channels";
-import { PLAN_LIST, RESULTS_DISCLAIMER, SPEND_DISCLOSURE } from "@/lib/plans";
+import { CORE_PLANS, RESULTS_DISCLAIMER, SPEND_DISCLOSURE } from "@/lib/plans";
 import { breadcrumbSchema, faqSchema, graph, webPageSchema } from "@/lib/schema";
 import { absoluteUrl } from "@/lib/site";
 
@@ -188,7 +188,7 @@ export function ChannelLanding({ channel }: { channel: Channel }) {
             </div>
 
             <div className="mx-auto mt-10 grid max-w-3xl gap-4 sm:grid-cols-2">
-              {PLAN_LIST.map((plan) => (
+              {CORE_PLANS.map((plan) => (
                 <div
                   key={plan.id}
                   className={`rounded-card border p-6 ${

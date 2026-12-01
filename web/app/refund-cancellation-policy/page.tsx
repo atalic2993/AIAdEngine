@@ -34,7 +34,7 @@ const BLOCKS: LegalBlock[] = [
     heading: "Subscription refunds",
     paragraphs: [
       "AI Ad Engine provides access to digital software, advertising technology and related digital services.",
-      "Except where otherwise required by applicable South African law, payments are not refundable once the applicable subscription period has commenced and access to the Services has been activated or made available.",
+      "Except under the Dealer Growth money-back guarantee below, or where otherwise required by applicable South African law, payments are not refundable once the applicable subscription period has commenced and access to the Services has been activated or made available.",
       "A customer choosing not to use the platform after access has been provided does not automatically create an entitlement to a refund.",
       "The following circumstances do not automatically qualify a customer for a refund:",
     ],
@@ -45,6 +45,16 @@ const BLOCKS: LegalBlock[] = [
       "Failure to use available features",
       "Changing their mind after access has been provided",
       "Not achieving the advertising performance they expected",
+    ],
+  },
+  {
+    heading: "Dealer Growth 30-day money-back guarantee",
+    paragraphs: [
+      "The Dealer Growth plan includes a 30-day subscription money-back guarantee.",
+      "If a Dealer Growth customer cancels within 30 days of their first Dealer Growth payment, AI Ad Engine will refund that first monthly subscription fee.",
+      "To claim the guarantee, the customer must request cancellation within those 30 days using the contact information published on aiadengine.co.za.",
+      "The guarantee covers the Dealer Growth subscription fee only. It does not cover advertising spend paid to Meta, Facebook, Instagram or any other advertising platform.",
+      "The guarantee applies once per dealership, to its first Dealer Growth subscription. It does not apply to renewal payments or to the Scale or Dominate plans.",
     ],
   },
   {
@@ -112,7 +122,7 @@ export default function RefundPolicyPage() {
       title="Refund & Cancellation Policy"
       path="/refund-cancellation-policy"
       description="How AI Ad Engine subscriptions are cancelled, when refunds apply and what happens to advertising spend paid to third-party platforms."
-      updated="August 2026"
+      updated="December 2026"
       blocks={BLOCKS}
     />
   );

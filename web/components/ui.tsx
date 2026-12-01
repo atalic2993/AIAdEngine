@@ -36,7 +36,7 @@ export function Eyebrow({ children }: { children: ReactNode }) {
 type ButtonProps = {
   href: string;
   children: ReactNode;
-  variant?: "primary" | "ghost";
+  variant?: "primary" | "ghost" | "chrome";
   className?: string;
   size?: "md" | "lg";
 };
@@ -54,7 +54,10 @@ export function ButtonLink({
   const styles =
     variant === "primary"
       ? "bg-brand text-navy shadow-[0_1px_0_rgba(255,255,255,0.35)_inset,0_10px_30px_-12px_rgba(11,132,246,0.8)] hover:bg-[#2f97ff]"
-      : "border border-line-strong bg-white/[0.03] text-ink hover:border-white/30 hover:bg-white/[0.07]";
+      : variant === "chrome"
+        ? // Polished silver from the logo lettering, for the fully managed plan.
+          "bg-[linear-gradient(180deg,#ffffff_0%,#e3ebf7_45%,#c2cfe2_100%)] text-navy shadow-[0_1px_0_rgba(255,255,255,0.9)_inset,0_12px_32px_-14px_rgba(213,222,236,0.75)] hover:bg-[linear-gradient(180deg,#ffffff_0%,#eef3fa_45%,#d5deec_100%)]"
+        : "border border-line-strong bg-white/[0.03] text-ink hover:border-white/30 hover:bg-white/[0.07]";
   return (
     <Link href={href} className={`${base} ${sizing} ${styles} ${className}`}>
       {children}

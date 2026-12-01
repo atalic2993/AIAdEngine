@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ButtonLink, Container, Section } from "@/components/ui";
 import { DELIVERY_PROMISE } from "@/lib/business";
-import { RESULTS_DISCLAIMER, SPEND_DISCLOSURE } from "@/lib/plans";
+import { DEALER_GUARANTEE, RESULTS_DISCLAIMER, SPEND_DISCLOSURE } from "@/lib/plans";
 
 /**
  * "plain" is the same answer as flat text. The visible page can use a link or
@@ -27,7 +27,7 @@ const FAQS: Array<{ q: string; a: React.ReactNode; plain?: string }> = [
   },
   {
     q: "Is a CRM included?",
-    a: "Yes. Both plans include a CRM, which keeps customer details, enquiries and conversations organised in one place, plus a sales pipeline for tracking opportunities from enquiry towards a sale. Your team still needs to follow up with customers.",
+    a: "Yes. Every plan includes a CRM, which keeps customer details, enquiries and conversations organised in one place, plus a sales pipeline for tracking opportunities from enquiry towards a sale. Your team still needs to follow up with customers.",
   },
   {
     q: "What does the AI do, and what do I control?",
@@ -65,6 +65,10 @@ const FAQS: Array<{ q: string; a: React.ReactNode; plain?: string }> = [
   {
     q: "What is the difference between Scale and Dominate?",
     a: "Scale is the self-service plan for businesses that want to run their own campaigns. Dominate includes the same platform plus done-with-you campaign setup, help building and launching campaigns, priority onboarding and priority support.",
+  },
+  {
+    q: "What is Dealer Growth?",
+    a: `Dealer Growth is our fully managed advertising plan for car dealerships, at R3,999 per month per dealership. It includes everything in Dominate, plus four 30-second vehicle commercials a month, static vehicle ads, fully managed Facebook and Instagram campaigns, individual vehicle promotions, buyer retargeting and direct-to-WhatsApp enquiries. ${DEALER_GUARANTEE}`,
   },
 ];
 

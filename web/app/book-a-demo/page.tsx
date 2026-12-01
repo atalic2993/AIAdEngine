@@ -160,7 +160,7 @@ export default function BookADemoPage() {
               <div className="rounded-card border border-line bg-navy-2/70 p-6">
                 <h3 className="text-[16px] font-semibold">Ready without the call?</h3>
                 <p className="mt-2 text-[15px] leading-relaxed text-muted">
-                  Both plans are month-to-month and you can cancel any time.
+                  All plans are month-to-month and you can cancel any time.
                 </p>
                 <div className="mt-5 flex flex-wrap gap-3">
                   <ButtonLink href="/#pricing" variant="ghost">

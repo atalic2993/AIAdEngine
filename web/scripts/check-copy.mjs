@@ -11,6 +11,7 @@ const forbidden = [
   { pattern: /steady optimisation took Polvytjie/i, reason: "Polvytjie causation is not approved" },
   { pattern: /Stop boosting posts/i, reason: "Old Meta-only hero positioning" },
   { pattern: />\s*Get started\s*</i, reason: "Use an outcome-specific call to action" },
+  { pattern: /\bboth plans\b/i, reason: "There are three plans; say \"all plans\" or \"every plan\"" },
 ];
 
 function isLegalFile(filePath) {
